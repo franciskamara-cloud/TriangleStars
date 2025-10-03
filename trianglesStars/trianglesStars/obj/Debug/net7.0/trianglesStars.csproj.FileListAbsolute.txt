@@ -1,0 +1,15 @@
+/Users/user/Projects/trianglesStars/trianglesStars/bin/Debug/net7.0/trianglesStars
+/Users/user/Projects/trianglesStars/trianglesStars/bin/Debug/net7.0/trianglesStars.deps.json
+/Users/user/Projects/trianglesStars/trianglesStars/bin/Debug/net7.0/trianglesStars.runtimeconfig.json
+/Users/user/Projects/trianglesStars/trianglesStars/bin/Debug/net7.0/trianglesStars.dll
+/Users/user/Projects/trianglesStars/trianglesStars/bin/Debug/net7.0/trianglesStars.pdb
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.csproj.AssemblyReference.cache
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.AssemblyInfoInputs.cache
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.AssemblyInfo.cs
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.csproj.CoreCompileInputs.cache
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.dll
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/refint/trianglesStars.dll
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.pdb
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/trianglesStars.genruntimeconfig.cache
+/Users/user/Projects/trianglesStars/trianglesStars/obj/Debug/net7.0/ref/trianglesStars.dll
